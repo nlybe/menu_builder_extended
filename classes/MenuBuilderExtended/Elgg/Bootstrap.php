@@ -28,7 +28,7 @@ class Bootstrap extends DefaultPluginBootstrap {
 
 		$action_path = elgg_get_plugins_path() . 'menu_builder_extended/actions';
 		elgg_unregister_action('menu_builder/menu_item/edit');
-    	elgg_register_action('menu_builder/menu_item/edit', "$action_path/menu_builder_extended/menu_item/edit.php");
+    	elgg_register_action('menu_builder/menu_item/edit', "$action_path/menu_builder_extended/menu_item/edit.php", 'admin');
 				
 	}
 

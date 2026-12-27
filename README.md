@@ -1,6 +1,6 @@
 # Menu Builder Extended
 
-![Elgg 5.1](https://img.shields.io/badge/Elgg-5.1-orange.svg?style=flat-square)
+![Elgg 6.0](https://img.shields.io/badge/Elgg-6.0-orange.svg?style=flat-square)
 
 Extension of [menu_builder](https://github.com/ColdTrick/menu_builder) plugin for multilingual support.
 

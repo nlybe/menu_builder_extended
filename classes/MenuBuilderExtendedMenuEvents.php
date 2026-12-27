@@ -82,7 +82,7 @@ class MenuBuilderExtendedMenuEvents {
 				// open in lightbox
 				$lightbox = (bool) elgg_extract('lightbox', $menu_item, false);
 				unset($menu_item['lightbox']);
-				if ($lightbox) {
+				if ($lightbox && !elgg_in_context('menu_builder_manage')) {
 					$menu_item['link_class'] = ['elgg-lightbox'];
 				}
 				
@@ -105,7 +105,9 @@ class MenuBuilderExtendedMenuEvents {
 				'name' => 'menu_builder_add',
 				'icon' => 'plus',
 				'text' => elgg_echo('menu_builder:edit_mode:add'),
-				'href' => elgg_http_add_url_query_elements('ajax/view/menu_builder/edit_item', [
+				'href' => elgg_generate_url('ajax', [
+					'type' => 'view',
+					'segments' => 'menu_builder/edit_item',
 					'item_name' => 'menu_builder_add',
 					'menu_name' => $current_menu,
 				]),
