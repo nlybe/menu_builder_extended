@@ -1,5 +1,10 @@
 # Change Log
 
+## 7.4 (Dec 2026)
+
+- Upgraded for Elgg 7.x compatibility (requires PHP 8.3); Elgg 6.x is no longer supported
+- Requires menu_builder 12
+
 ## 6.3.1  (December 2026)
 - Fix on composer.json
 

@@ -9,7 +9,7 @@ use MenuBuilderExtended\Elgg\Bootstrap;
 return [
     'plugin' => [
         'name' => 'Menu Builder Extended',
-		'version' => '6.3.1',
+		'version' => '7.4',
 		'dependencies' => [
 			'menu_builder' => [],
 		],
